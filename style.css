@@ -27,3 +27,14 @@ h3 + p { margin-top: 6px; }
   nav { column-gap: 16px; }
   .affiliation { font-size: 16px; }
 }
+
+.term + .term { margin-top: 22px; }
+.term h3 { font-size: 16px; }
+dl { margin: 6px 0 0; display: grid; grid-template-columns: max-content 1fr; gap: 4px 22px; align-items: baseline; }
+dt { color: #596472; font-size: 14px; font-variant-numeric: tabular-nums; }
+dd { margin: 0; }
+@media (max-width: 480px) {
+  dl { gap: 7px 12px; }
+  dt { font-size: 12px; }
+  dd { font-size: 15px; }
+}
